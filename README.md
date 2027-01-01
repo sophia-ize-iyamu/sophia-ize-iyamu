@@ -1,4 +1,4 @@
-<p><a href="https://sophia-ize-iyamu.pages.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="100%" alt="Sophia Ize-Iyamu. I build and test AI systems and autonomous robots. A driverless haul truck finds its position, plans a route, detects the tanks, fences and site office in its way, and dumps oil sand at a crusher."></picture></a></p>
+<p><a href="https://sophia-ize-iyamu.pages.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="100%" alt="Sophia Ize-Iyamu. ML / AI, Robotics, Animations. A driverless haul truck finds its position, plans a route, detects the tanks, fences and site office in its way, and dumps oil sand at a crusher."></picture></a></p>
 
 <p align="center">
   <a href="https://sophia-ize-iyamu.pages.dev"><img src="assets/link-portfolio.svg" height="28" alt="Portfolio"></a>
@@ -12,13 +12,15 @@ I fine-tune and evaluate language models, and I build robots that plan routes an
 
 ## Robots
 
-<img align="right" width="46%" src="assets/robots-collage.webp" alt="4 looping CAD animations. The maze rover finds an orange block and delivers it. The chess gantry shows its 3 directions of movement, then moves a rook to give checkmate. The pancake arm shows how its 5 joints turn, flips a pancake and serves it, then 1,000 simulated test runs play at once and 991 land right. Anfe unfolds from a ball, stands and waves. Then all 4 come apart and go back together.">
+<img align="right" width="46%" src="assets/robots-collage.webp" alt="4 looping CAD animations. The maze rover finds an orange block and delivers it. The chess gantry moves along its 3 axes, then moves a rook to give checkmate. The pancake arm's 1,000 simulated test runs play at once, and the floor turns green under the 991 that put the pancake in the right place and red under the other 9. Then the view zooms in on 1 arm as its 5 joints turn and it flips and serves a pancake. The aortic lump finder presses a simulated piece of aortic wall, maps its stiffness and circles a hidden soft lump. Each robot comes apart and goes back together.">
 
 **[Autonomous maze rover](https://github.com/sophia-ize-iyamu/autonomous-maze-rover)**: from a random start, it finds a block and delivers it. It matches ultrasonic readings to a stored map, then plans its route with breadth-first search. Its final trial took **3&nbsp;min&nbsp;14&nbsp;s**, with no collisions. On our team of 4, I modeled the chassis in CAD and co-wrote the Python localization and obstacle-avoidance code.
 
 **Chess gantry**: given a move such as d1xg4, it clears the captured piece, then moves its own. I built it with a team of 4 for a course project, with Arduino C++ firmware for 3&nbsp;stepper motors and a servo gripper. The animation shows my own new version, adapted from that initial design. It lifts pieces with a magnet and hasn't been built.
 
 **Pancake arm**: a 5-joint robot arm I designed in CAD and trained in simulation, with reinforcement learning, to flip a pancake and slide it onto a plate. In 1,000 simulated tests, it flipped all 1,000 and put 991 in the right place. It hasn't been built.
+
+**Aortic lump finder**: a benchtop robot I'm designing for aneurysm research. It feels for hidden lumps in small samples of aortic wall. After 16 evenly spaced presses, it picks each new spot itself, based on where a lump could be. So far, it's a CAD design and a simulation.
 
 **[Anfe](https://anfe.pages.dev)**: an AI companion robot I'm designing for the home. It unfolds from a 27&nbsp;cm ball to stand 60&nbsp;cm tall, with 4&nbsp;omni wheels and 2&nbsp;arms of 6&nbsp;motors each. I checked the 3rd CAD revision for collisions through the whole transformation.
 
