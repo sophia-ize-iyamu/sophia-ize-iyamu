@@ -1,4 +1,4 @@
-<p><a href="https://sophia-ize-iyamu.pages.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="100%" alt="Sophia Ize-Iyamu. I build and test AI systems and robots. A small rover follows its planned route through a maze to an orange block."></picture></a></p>
+<p><a href="https://sophia-ize-iyamu.pages.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="100%" alt="Sophia Ize-Iyamu. I build and test AI systems and robots. An autonomous haul truck carries oil sand from a shovel to a crusher, around the tanks, fences and site office in its way."></picture></a></p>
 
 <p align="center">
   <a href="https://sophia-ize-iyamu.pages.dev"><img src="assets/link-portfolio.svg" height="28" alt="Portfolio"></a>
