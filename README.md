@@ -12,15 +12,15 @@ I fine-tune and evaluate language models, and I build robots that plan routes an
 
 ## Robots
 
-<img align="right" width="32%" src="assets/rover-pickup.gif" alt="The rover drives up to an orange block and grips it">
+<p align="center"><img src="assets/robots-collage.webp" width="640" alt="4 looping CAD animations. The maze rover turns as its 3 decks lift apart. The chess gantry captures a knight with a rook. The pancake arm flips a pancake. Anfe unfolds from a ball to standing."></p>
 
 **[Autonomous maze rover](https://github.com/sophia-ize-iyamu/autonomous-maze-rover)**: from a random start, it finds a block and delivers it. It matches ultrasonic readings to a stored map, then plans its route with breadth-first search. Its final trial took **3&nbsp;min&nbsp;14&nbsp;s**, with no collisions. On our team of 4, I modeled the chassis in CAD and co-wrote the Python localization and obstacle-avoidance code.
 
-**Chess gantry**: given a move such as d1xg4, it clears the captured piece, then moves its own. I designed, built and programmed the machine for a course project, with C++ firmware for 3&nbsp;stepper motors and a servo gripper.
+**Chess gantry**: given a move such as d1xg4, it clears the captured piece, then moves its own. I built it with a team of 4 for a course project, with Arduino C++ firmware for 3&nbsp;stepper motors and a servo gripper. The animation shows my own new version, adapted from that initial design. It lifts pieces with a magnet and hasn't been built.
+
+**Pancake arm**: a 5-joint robot arm I designed in CAD and trained in simulation, with reinforcement learning, to flip a pancake and slide it onto a plate. In 1,000 simulated tests, it flipped all 1,000 and put 991 in the right place. It hasn't been built.
 
 **[Anfe](https://anfe.pages.dev)**: an AI companion robot I'm designing for the home. It unfolds from a 27&nbsp;cm ball to stand 60&nbsp;cm tall, with 4&nbsp;omni wheels and 2&nbsp;arms of 6&nbsp;motors each. I checked the 3rd CAD revision for collisions through the whole transformation.
-
-<br clear="right">
 
 ## AI with measured results
 
