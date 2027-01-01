@@ -22,8 +22,6 @@ I fine-tune and evaluate language models, and I build robots that plan routes an
 
 **Aortic lump finder**: a benchtop robot I'm designing for aneurysm research. It feels for hidden lumps in small samples of aortic wall. After 16 evenly spaced presses, it picks each new spot itself, based on where a lump could be. So far, it's a CAD design and a simulation.
 
-**[Anfe](https://anfe.pages.dev)**: an AI companion robot I'm designing for the home. It unfolds from a 27&nbsp;cm ball to stand 60&nbsp;cm tall, with 4&nbsp;omni wheels and 2&nbsp;arms of 6&nbsp;motors each. I checked the 3rd CAD revision for collisions through the whole transformation.
-
 <br clear="right">
 
 ## AI with measured results
