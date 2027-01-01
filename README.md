@@ -12,7 +12,7 @@ I fine-tune and evaluate language models, and I build robots that plan routes an
 
 ## Robots
 
-<img align="right" width="46%" src="assets/robots-collage.webp" alt="4 looping CAD animations. The maze rover finds an orange block and delivers it. The chess gantry captures a knight with a rook. The pancake arm flips a pancake and serves it. Anfe unfolds from a ball, stands and waves. Then all 4 come apart and go back together.">
+<img align="right" width="46%" src="assets/robots-collage.webp" alt="4 looping CAD animations. The maze rover finds an orange block and delivers it. The chess gantry shows its 3 directions of movement, then moves a rook to give checkmate. The pancake arm flips a pancake and serves it. Anfe unfolds from a ball, stands and waves. Then all 4 come apart and go back together.">
 
 **[Autonomous maze rover](https://github.com/sophia-ize-iyamu/autonomous-maze-rover)**: from a random start, it finds a block and delivers it. It matches ultrasonic readings to a stored map, then plans its route with breadth-first search. Its final trial took **3&nbsp;min&nbsp;14&nbsp;s**, with no collisions. On our team of 4, I modeled the chassis in CAD and co-wrote the Python localization and obstacle-avoidance code.
 
