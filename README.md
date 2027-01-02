@@ -12,15 +12,15 @@ I fine-tune and evaluate language models, and I build robots that plan routes an
 
 ## Robots
 
-<img align="right" width="46%" src="assets/robots-collage.webp" alt="4 looping CAD animations. The maze rover finds an orange block and delivers it. The chess gantry moves along its 3 axes, then moves a rook to give checkmate. The pancake arm's 1,000 simulated test runs play at once, and the floor turns green under the 991 that put the pancake in the right place and red under the other 9. Then the view zooms in on 1 arm as its 5 joints turn and it flips and serves a pancake. The aortic lump finder moves along its 3 axes, then scans a simulated piece of aortic wall with ultrasound. A hidden lump shows up as a dark spot, the robot circles it, and the sample is sliced there to show the lump inside. Each robot comes apart and goes back together.">
+<img align="right" width="46%" src="assets/robots-collage.webp" alt="4 looping CAD animations. The aortic lump finder moves along its 3 axes, then scans a simulated piece of aortic wall with ultrasound. A hidden lump shows up as a dark spot, the robot circles it, and the sample is sliced there to show the lump inside. The maze rover finds an orange block and delivers it. The chess gantry moves along its 3 axes, then moves a rook to give checkmate. The pancake arm's 1,000 simulated test runs play at once, and the floor turns green under the 991 that put the pancake in the right place and red under the other 9. Then the view zooms in on 1 arm as its 5 joints turn and it flips and serves a pancake. Each robot comes apart and goes back together.">
+
+**Aortic lump finder**: a benchtop robot I'm designing for aneurysm research. It scans a small sample of aortic wall with 50&nbsp;MHz ultrasound, looks for dark spots that could be hidden lumps, and shows where to slice it for the microscope. So far, it's a CAD design and a simulation.
 
 **[Autonomous maze rover](https://github.com/sophia-ize-iyamu/autonomous-maze-rover)**: from a random start, it finds a block and delivers it. It matches ultrasonic readings to a stored map, then plans its route with breadth-first search. Its final trial took **3&nbsp;min&nbsp;14&nbsp;s**, with no collisions. On our team of 4, I modeled the chassis in CAD and co-wrote the Python localization and obstacle-avoidance code.
 
 **[Chess gantry](https://github.com/sophia-ize-iyamu/chess-gantry)**: given a move such as d1xg4, it clears the captured piece, then moves its own. I built it with a team of 4 for a course project, with Arduino C++ firmware for 3&nbsp;stepper motors and a servo gripper. The animation shows my own new version, adapted from that initial design. It lifts pieces with a magnet and hasn't been built.
 
 **[Pancake arm](https://github.com/sophia-ize-iyamu/pancake-arm)**: a 5-joint robot arm I designed in CAD and trained in simulation, with reinforcement learning, to flip a pancake and slide it onto a plate. In 1,000 simulated tests, it flipped all 1,000 and put 991 in the right place. It hasn't been built.
-
-**Aortic lump finder**: a benchtop robot I'm designing for aneurysm research. It scans a small sample of aortic wall with 50&nbsp;MHz ultrasound, looks for dark spots that could be hidden lumps, and shows where to slice it for the microscope. So far, it's a CAD design and a simulation.
 
 <br clear="right">
 
@@ -37,10 +37,10 @@ I fine-tune and evaluate language models, and I build robots that plan routes an
   </picture>
 </p>
 
-- **[Headline fine-tune](https://github.com/sophia-ize-iyamu/finance-headline-sentiment-dpo)** ([model](https://huggingface.co/sophia-ize-iyamu/qwen2.5-0.5b-finsent-dpo)): I trained Qwen2.5-0.5B on 2,000 preference pairs, using DPO with an SFT term and LoRA, then served it with vLLM.
-- **[Quote evaluation](https://github.com/sophia-ize-iyamu/quote-faithfulness-eval)**: I checked 120 answers from 2 small models for made-up quotes and unsupported claims, in the UK AI Security Institute's Inspect framework. With 1 added prompt line, they flagged every unsupported claim but wrongly refused 1 of 24 supported ones.
-- **[Multi-GPU benchmark](https://github.com/sophia-ize-iyamu/dpo-multi-gpu-benchmark)**: I timed that fine-tune under DDP, ZeRO-2 and FSDP2, and wrote an RMSNorm kernel in Triton.
 - **[Earnings call Q&A](https://github.com/sophia-ize-iyamu/earnings-qa-service)** ([live demo](https://huggingface.co/spaces/sophia-ize-iyamu/earnings-qa-service)): my FastAPI service checks every quote word for word and flags unverified ones for review.
+- **[Headline fine-tune](https://github.com/sophia-ize-iyamu/finance-headline-sentiment-dpo)** ([model](https://huggingface.co/sophia-ize-iyamu/qwen2.5-0.5b-finsent-dpo)): I trained Qwen2.5-0.5B on 2,000 preference pairs, using DPO with an SFT term and LoRA, then served it with vLLM.
+- **[Multi-GPU benchmark](https://github.com/sophia-ize-iyamu/dpo-multi-gpu-benchmark)**: I timed that fine-tune under DDP, ZeRO-2 and FSDP2, and wrote an RMSNorm kernel in Triton.
+- **[Quote evaluation](https://github.com/sophia-ize-iyamu/quote-faithfulness-eval)**: I checked 120 answers from 2 small models for made-up quotes and unsupported claims, in the UK AI Security Institute's Inspect framework. With 1 added prompt line, they flagged every unsupported claim but wrongly refused 1 of 24 supported ones.
 - **[Voice AI interviewer](https://github.com/sophia-ize-iyamu/clocked)**: a game I built and deployed alone in 1 day, with an ElevenLabs agent, tool calls and a backup model.
 
 ## Open-source reviews
@@ -49,13 +49,13 @@ I fine-tune and evaluate language models, and I build robots that plan routes an
 - **[Inspect Evals #2491](https://github.com/UKGovernmentBEIS/inspect_evals/pull/2491#pullrequestreview-6516282310)**: I tested a contributor's scorer fix on 2,000 published answers. Wrong answers that passed fell from 189 of 1,046 to 0.
 
 <details>
-<summary><strong>More work in data, security, finance and manufacturing, plus certificates</strong></summary>
+<summary><strong>More work in data, finance, manufacturing and security, plus certificates</strong></summary>
 <br>
 
-- **Data:** [taxi lakehouse](https://github.com/sophia-ize-iyamu/medallion-lakehouse) in PySpark and Delta Lake, with 2.96M trips checked against 14 rules. [Lead scoring](https://github.com/sophia-ize-iyamu/lead-scoring-experiments) that beat random calling by 47% in a replay of 1,640 bank calls. [Patient survey analysis](https://github.com/sophia-ize-iyamu/member-experience-analysis) of about 4,800 U.S. hospitals, where nurse communication was the strongest driver of recommendations.
-- **Security:** [quantum-safe scanner](https://github.com/sophia-ize-iyamu/quantum-safe-scanner) that finds RSA and elliptic-curve cryptography in code, with the NIST replacement for each.
+- **Data:** [lead scoring](https://github.com/sophia-ize-iyamu/lead-scoring-experiments) that beat random calling by 47% in a replay of 1,640 bank calls. [Patient survey analysis](https://github.com/sophia-ize-iyamu/member-experience-analysis) of about 4,800 U.S. hospitals, where nurse communication was the strongest driver of recommendations. [Taxi lakehouse](https://github.com/sophia-ize-iyamu/medallion-lakehouse) in PySpark and Delta Lake, with 2.96M trips checked against 14 rules.
 - **Finance:** [value premium study](https://github.com/sophia-ize-iyamu/value-premium-study). Cheap U.S. stocks beat expensive ones by 5.1% a year from July 1963 to 1992 and 2.3% since, a drop that could be chance.
-- **Manufacturing:** [Takt](https://github.com/sophia-ize-iyamu/takt-mes-monitor), a C# and SQL shift report on downtime, first-pass yield and defects at each work center (synthetic data). [Ember](https://github.com/sophia-ize-iyamu/ember-heater-sizer), a sizing and quoting tool for industrial heaters.
-- **Certificates:** [Fundamentals of Agents](https://huggingface.co/datasets/agents-course/certificates/resolve/main/certificates/sophia-ize-iyamu/2026-12-27.png) (Hugging Face), [AI Fluency: Framework and foundations](https://academy.claude.com/verify/ad71cdadef75aabc221109acb08c91a4) (Anthropic), [dbt Fundamentals](https://credentials.getdbt.com/522b334e-b573-47fe-902c-c8d5f5c2ea4c) (dbt Labs) and AWS Cloud Practitioner Essentials. Machining & Welding (George Brown), 2&nbsp;Snowflake Hands-On Essentials workshops and 39&nbsp;Salesforce Trailhead badges.
+- **Manufacturing:** [Ember](https://github.com/sophia-ize-iyamu/ember-heater-sizer), a sizing and quoting tool for industrial heaters. [Takt](https://github.com/sophia-ize-iyamu/takt-mes-monitor), a C# and SQL shift report on downtime, first-pass yield and defects at each work center (synthetic data).
+- **Security:** [quantum-safe scanner](https://github.com/sophia-ize-iyamu/quantum-safe-scanner) that finds RSA and elliptic-curve cryptography in code, with the NIST replacement for each.
+- **Certificates:** [AI Fluency: Framework and foundations](https://academy.claude.com/verify/ad71cdadef75aabc221109acb08c91a4) (Anthropic), AWS Cloud Practitioner Essentials, [dbt Fundamentals](https://credentials.getdbt.com/522b334e-b573-47fe-902c-c8d5f5c2ea4c) (dbt Labs) and [Fundamentals of Agents](https://huggingface.co/datasets/agents-course/certificates/resolve/main/certificates/sophia-ize-iyamu/2026-12-27.png) (Hugging Face). Machining & Welding (George Brown), 39&nbsp;Salesforce Trailhead badges and 2&nbsp;Snowflake Hands-On Essentials workshops.
 
 </details>
