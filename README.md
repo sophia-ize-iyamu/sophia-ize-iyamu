@@ -18,7 +18,7 @@ I fine-tune and evaluate language models, and I build robots that plan routes an
 
 **[Chess gantry](https://github.com/sophia-ize-iyamu/chess-gantry)**: given a move such as d1xg4, it clears the captured piece, then moves its own. I built it with a team of 4 for a course project, with Arduino C++ firmware for 3&nbsp;stepper motors and a servo gripper. The animation shows my own new version, adapted from that initial design. It lifts pieces with a magnet and hasn't been built.
 
-**Pancake arm**: a 5-joint robot arm I designed in CAD and trained in simulation, with reinforcement learning, to flip a pancake and slide it onto a plate. In 1,000 simulated tests, it flipped all 1,000 and put 991 in the right place. It hasn't been built.
+**[Pancake arm](https://github.com/sophia-ize-iyamu/pancake-arm)**: a 5-joint robot arm I designed in CAD and trained in simulation, with reinforcement learning, to flip a pancake and slide it onto a plate. In 1,000 simulated tests, it flipped all 1,000 and put 991 in the right place. It hasn't been built.
 
 **Aortic lump finder**: a benchtop robot I'm designing for aneurysm research. It scans a small sample of aortic wall with 50&nbsp;MHz ultrasound, looks for dark spots that could be hidden lumps, and shows where to slice it for the microscope. So far, it's a CAD design and a simulation.
 
