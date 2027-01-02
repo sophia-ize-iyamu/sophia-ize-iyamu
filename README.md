@@ -16,7 +16,7 @@ I fine-tune and evaluate language models, and I build robots that plan routes an
 
 **[Autonomous maze rover](https://github.com/sophia-ize-iyamu/autonomous-maze-rover)**: from a random start, it finds a block and delivers it. It matches ultrasonic readings to a stored map, then plans its route with breadth-first search. Its final trial took **3&nbsp;min&nbsp;14&nbsp;s**, with no collisions. On our team of 4, I modeled the chassis in CAD and co-wrote the Python localization and obstacle-avoidance code.
 
-**Chess gantry**: given a move such as d1xg4, it clears the captured piece, then moves its own. I built it with a team of 4 for a course project, with Arduino C++ firmware for 3&nbsp;stepper motors and a servo gripper. The animation shows my own new version, adapted from that initial design. It lifts pieces with a magnet and hasn't been built.
+**[Chess gantry](https://github.com/sophia-ize-iyamu/chess-gantry)**: given a move such as d1xg4, it clears the captured piece, then moves its own. I built it with a team of 4 for a course project, with Arduino C++ firmware for 3&nbsp;stepper motors and a servo gripper. The animation shows my own new version, adapted from that initial design. It lifts pieces with a magnet and hasn't been built.
 
 **Pancake arm**: a 5-joint robot arm I designed in CAD and trained in simulation, with reinforcement learning, to flip a pancake and slide it onto a plate. In 1,000 simulated tests, it flipped all 1,000 and put 991 in the right place. It hasn't been built.
 
