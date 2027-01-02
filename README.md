@@ -45,8 +45,8 @@ I fine-tune and evaluate language models, and I build robots that plan routes an
 
 ## Open-source reviews
 
-- **[Inspect Evals #2491](https://github.com/UKGovernmentBEIS/inspect_evals/pull/2491#pullrequestreview-6516282310)**: I tested a contributor's scorer fix on 2,000 published answers. Wrong answers that passed fell from 189 of 1,046 to 0.
 - **[Hugging Face Agents Course #809](https://github.com/huggingface/agents-course/pull/809#pullrequestreview-6569810896)**: I ran all 12 Hub Stats tools on 3 library versions. On the 2 newer ones, 0&nbsp;worked before the fix and 12 after.
+- **[Inspect Evals #2491](https://github.com/UKGovernmentBEIS/inspect_evals/pull/2491#pullrequestreview-6516282310)**: I tested a contributor's scorer fix on 2,000 published answers. Wrong answers that passed fell from 189 of 1,046 to 0.
 
 <details>
 <summary><strong>More work in data, security, finance and manufacturing, plus certificates</strong></summary>
