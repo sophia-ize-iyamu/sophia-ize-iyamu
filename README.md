@@ -1,4 +1,4 @@
-<p><a href="https://sophia-ize-iyamu.pages.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="100%" alt="Sophia Ize-Iyamu. ML / AI, Robotics, Animations. A driverless haul truck finds its position, plans a route, detects the tanks, fences and site office in its way, and dumps oil sand at a crusher."></picture></a></p>
+<p><a href="https://sophia-ize-iyamu.pages.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="100%" alt="Sophia Ize-Iyamu. ML / AI, Robots, Animation. A driverless haul truck finds its position, plans a route, detects the tanks, fences and site office in its way, and dumps oil sand at a crusher."></picture></a></p>
 
 <p align="center">
   <a href="https://sophia-ize-iyamu.pages.dev"><img src="assets/link-portfolio.svg" height="28" alt="Portfolio"></a>
